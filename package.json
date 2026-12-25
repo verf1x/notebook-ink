@@ -1,0 +1,9 @@
+{
+  "name": "notebook-ink",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "pdfkit": "^0.21.0"
+  }
+}
